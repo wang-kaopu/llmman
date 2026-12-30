@@ -14,7 +14,7 @@ v*-b*-*)
 	echo "${build%%-*}"
 	;;
 v*)
-	curl -fsSL --retry 8 \
+	curl -fsSL --retry 6 --retry-all-errors \
 		"https://github.com/ggml-org/llama.cpp/releases/download/$pin/nightly-tag.txt" |
 		tr -d '[:space:]'
 	echo
